@@ -20,11 +20,11 @@ When the radius_server starts it calls Module:init/2 to initialize the callback 
 ![init diagram](https://raw.github.com/vances/radierl/master/examples/doc/callbacks-init.png)
 
 ## Handling Requests
-The radius_fsm transaction handler process calls the Module:request/3 callback function when a request is first received.  The result should be a RADIUS response packet, as returned by radius:codec/1.
+The radius_fsm transaction handler process calls the Module:request/4 callback function when a request is first received.  The result should be a RADIUS response packet, as returned by radius:codec/1.
 
 ![request diagram](https://raw.github.com/vances/radierl/master/examples/doc/callbacks-request.png)
 
 ## Termination
-The radius_server process calls the Module:terminate/1 callback function when it is about to shutdown.
+The radius_server process calls the Module:terminate/2 callback function when it is about to shutdown.
 
 ![terminate diagram](https://raw.github.com/vances/radierl/master/examples/doc/callbacks-terminate.png)
